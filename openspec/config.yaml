@@ -1,0 +1,27 @@
+schema: spec-driven
+
+context: |
+  Project: Full-Stack Parking Management System.
+  Workspace root: C:\Users\kumar\Documents\workShop_project\SDD.
+  Scope rule: Keep implementation inside the SDD folder unless the user explicitly changes scope.
+  Backend: Python 3, Flask, Flask-SQLAlchemy, Flask-CORS, SQLite.
+  Frontend: React, JavaScript, HTML, CSS.
+  Database: SQLite file at instance/parking.db under the SDD root.
+  API base URL: http://127.0.0.1:5000/api.
+  Frontend state rule: Do not use localStorage or browser persistence for parking state.
+  Primary domain objects: Spot, Reservation, Reminder.
+  OS target: Windows-compatible local paths and commands.
+
+rules:
+  proposal:
+    - Include what, why, scope, non-goals, and delta specifications.
+    - Keep implementation outside the proposal file.
+    - Call out whether the change affects backend, frontend, database, or OpenSpec specs.
+  design:
+    - Explain data model, API shape, frontend state flow, and Windows path considerations.
+    - Identify migration or data compatibility risks when models change.
+    - Keep reminder behavior explicit when a change involves notifications or follow-ups.
+  tasks:
+    - Use checkbox tasks.
+    - Break work into backend, frontend, database, and verification sections when relevant.
+    - Include checks for no localStorage and API base URL when frontend state is touched.

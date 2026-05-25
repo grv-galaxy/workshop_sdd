@@ -1,0 +1,8 @@
+name: initialize-parking-management-system
+schema: spec-driven
+status: proposed
+created: 2026-05-25
+artifacts:
+  proposal: proposal.md
+  design: design.md
+  tasks: tasks.md
