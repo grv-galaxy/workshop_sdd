@@ -1,0 +1,102 @@
+/* SpotCard.css */
+.spot-card {
+  padding: 1rem;
+  text-align: center;
+  cursor: pointer;
+  width: 150px;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.spot-card h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--color-text);
+}
+
+.reservation-info {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--color-text);
+  background: rgba(255,255,255,0.05);
+  padding: 0.4rem;
+  border-radius: var(--radius);
+}
+
+/* AdminDashboard.css */
+.admin-dashboard {
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  text-align: left;
+}
+
+.add-spot-section, .spot-management-section {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow);
+}
+
+.add-spot-form label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.add-spot-form input {
+  margin-top: 0.25rem;
+  padding: 0.4rem;
+  border: none;
+  border-radius: var(--radius);
+  background: rgba(255,255,255,0.1);
+  color: var(--color-text);
+}
+
+.add-spot-form .btn {
+  margin-top: 0.5rem;
+}
+
+.spot-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.spot-table th, .spot-table td {
+  padding: 0.6rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  text-align: left;
+}
+
+.spot-table th {
+  background: var(--color-surface);
+}
+
+.action-buttons .btn {
+  margin-right: 0.4rem;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+.btn {
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  background: var(--color-primary);
+  color: #fff;
+  transition: var(--shadow);
+}
+
+.btn-primary { background: var(--color-primary); }
+.btn-secondary { background: #6c757d; }
+.btn-danger { background: #dc3545; }
+.btn-outline { background: transparent; border: 1px solid var(--color-primary); color: var(--color-primary); }
+
+.btn:hover { opacity: 0.9; }

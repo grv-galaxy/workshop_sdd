@@ -1,0 +1,8 @@
+[
+  {"id": 1, "label": "A1", "status": "available"},
+  {"id": 2, "label": "A2", "status": "occupied"},
+  {"id": 3, "label": "A3", "status": "reserved"},
+  {"id": 4, "label": "B1", "status": "available"},
+  {"id": 5, "label": "B2", "status": "available"},
+  {"id": 6, "label": "B3", "status": "occupied"}
+]
